@@ -62,12 +62,7 @@
 ## 📊 GitHub Stats / 活動状況
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sentakuc7&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sentakuc7&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sentakuc7&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img src="https://streak-stats.demolab.com?user=sentakuc7&theme=tokyonight&hide_border=true&locale=ja" alt="GitHub streak" />
 </p>
 
 ---
